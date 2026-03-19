@@ -1,0 +1,12 @@
+spring.application.name=GestaoCondominio
+
+# Endereço do banco
+spring.datasource.url=
+
+# Credenciais
+spring.datasource.username=
+spring.datasource.password=
+
+# Config
+spring.jpa.hibernate.ddl-auto=create
+spring.datasource.driver-class-name=org.postgresql.Driver
